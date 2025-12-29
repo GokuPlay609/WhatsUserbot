@@ -271,4 +271,10 @@ Made with ❤️ by the community
 
 **Star ⭐ this repo if you find it useful!**
 
+---
+
+*🎵 This entire codebase was vibe coded with AI assistance.*
+*The owner takes no responsibility for any chaos that ensues.*
+*Use at your own risk, have fun, and don't blame me! 😎*
+
 </div>

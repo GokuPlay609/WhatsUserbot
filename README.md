@@ -39,10 +39,10 @@
 | Plugin | Commands |
 |--------|----------|
 | **Utils** | `.ping`, `.alive`, `.help`, `.info`, `.runtime` |
-| **Owner** | `.eval`, `.exec`, `.reload`, `.plugins`, `.sudo`, `.permit`, `.revoke`, `.restart`, `.shutdown` |
+| **Owner** | `.eval`, `.exec`, `.reload`, `.plugins`, `.sudo`, `.permit`, `.revoke`, `.restart`, `.shutdown`, `.test` |
 | **Media** | `.sticker`, `.toimg`, `.resize`, `.flip`, `.blur` |
 | **Group** | `.tagall`, `.kick`, `.add`, `.promote`, `.demote`, `.groupinfo`, `.leave`, `.mute`, `.unmute` |
-| **Fun** | `.joke`, `.quote`, `.flip`, `.roll`, `.8ball`, `.choose`, `.rate`, `.reverse`, `.mock`, `.ship` |
+| **Fun** | `.ascii`, `.joke`, `.quote`, `.flip`, `.roll`, `.8ball`, `.choose`, `.rate`, `.reverse`, `.mock`, `.ship` |
 | **Tools** | `.afk`, `.unafk`, `.save`, `.get`, `.notes`, `.delnote`, `.calc`, `.remind`, `.qr`, `.delete`, `.copy` |
 
 ## 🚀 Quick Start
@@ -57,7 +57,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/WhatsUserbot.git
+git clone https://github.com/GokuPlay609/WhatsUserbot.git
 cd WhatsUserbot
 
 # Run the interactive setup wizard

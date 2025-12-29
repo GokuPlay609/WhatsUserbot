@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  userbot:
+    build: .
+    container_name: whats-userbot
+    restart: unless-stopped
+    volumes:
+      # Persist session data
+      - ./data/session:/app/data/session
+      # Persist database
+      - ./data:/app/data
+      # Persist logs
+      - ./logs:/app/logs
+    environment:
+      - NODE_ENV=production
+    # Allow interactive QR code scan
+    tty: true
+    stdin_open: true
+    # Security settings
+    security_opt:
+      - no-new-privileges:true
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 2G
+        reservations:
+          cpus: '0.5'
+          memory: 512M
